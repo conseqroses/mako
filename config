@@ -1,0 +1,16 @@
+font=Iosevka 10
+width=320
+height=110
+margin=10
+padding=12
+border-size=2
+border-radius=0
+anchor=top-right
+default-timeout=5000
+ignore-timeout=0
+layer=overlay
+
+background-color=#11111be6
+progress-color=#3c3836
+border-color=#f38ba8
+text-color=#cdd6f4
