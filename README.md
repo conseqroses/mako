@@ -1,6 +1,6 @@
 # mako
 
-minimal mako notification daemon configuration using catppuccin mocha pink (`#f38ba8`) as the primary accent.
+simple mako notification daemon configuration using catppuccin mocha pink (`#f38ba8`) as the primary accent.
 
 ## details
 - **font:** Iosevka (10)
